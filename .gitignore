@@ -1,0 +1,30 @@
+# Local vault data
+password_vault_data/
+*.db
+*.sqlite
+*.json.bak
+*.key
+*.pem
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build outputs
+build/
+dist/
+*.spec.tmp
+*.log
+build_log.txt
+*.pid
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
